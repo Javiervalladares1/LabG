@@ -1,0 +1,9 @@
+[package]
+name = "software_renderer_obj"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Usa la librería del sistema (Homebrew) en lugar de bundled.
+sdl2 = "0.35"
+image = "0.24"
